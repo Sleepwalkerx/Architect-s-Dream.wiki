@@ -1,11 +1,11 @@
-## Home
+# Home
 * **[Home](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki)**
-## Basic mod features
+# Basic mod features
 * **[Technical Drawing]()**
 * **[Creating your own drawing]()**
 * **[Draftsman]()**
 * **[Wonder of the world]()**
-## Advanced mod features
+# Advanced mod features
 ### File System
 * **[File hierarchy]()**
 * **[File Format](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Structure-File-Format)**
