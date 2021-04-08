@@ -3,7 +3,7 @@
 # Basic mod features
 * **[Technical Drawing]()**
 * **[Creating your own drawing]()**
-* **[Draftsman]()**
+* **[Draftsman](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Draftsman)**
 * **[Wonder of the world]()**
 # Advanced mod features
 ### File System
