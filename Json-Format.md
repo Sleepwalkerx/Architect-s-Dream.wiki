@@ -1,4 +1,6 @@
-| Json type | Name | Description | Default |
+# Basic Notation
+
+| Type | Name | Description | Default |
 | --- | :---: | --- | :---: |
 | _StringArray_ | `author` |  Authors of the structure | ["anonymous"] |
 | _Enum_ | `rarity` | Rarity of structure<br><table><tr><th>full</th><th>lost</th><th>broken</th></tr></table> | "full" | 
@@ -8,5 +10,18 @@
 | _UFloat_ | `version` | Structure file version | $mod_version$ |
 <br>
 
-| Json type | Name | Description | Default |
-| --- | :---: | --- | :---: |
+# Object containers
+
+| Type | Name | Description | Default |
+| ---  |:---: |     ---     |  :---:  |
+| _Object_ | `palette` | Entity palette with which you can create **validators**. Consists of container [key names](#keys--propertys), which in turn consist of [propertys](#keys--propertys). Appropriate indexing of objects, starting at 0. Required structure component that cannot be omitted. | … |
+| _Object_ | `structure` | A container for keys whose names are associated with names in the palette. The entity index will be taken from the palette of the given key. The type of each key is **_Object_**. Mandatory component of the file. | … |
+| _Object_ | `structureformless` | A container for keys whose names are associated with names in the palette. The entity index will be taken from the palette of the given key. Since specifying a validator is optional (they are all [ValidatorFormless](#validatorformless)), each key is of type **_UIntArray_**, which consists of indexes of entities from the palette. Can be omitted. | EMPTY |
+
+# Keys & Propertys
+
+# Validator
+A validator is an algorithm by which the correspondence of entities from the palette in the world is checked.
+### ValidatorCoord
+
+### ValidatorFormless
