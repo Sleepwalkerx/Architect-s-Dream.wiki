@@ -18,10 +18,31 @@
 | _Object_ | `structure` | A container for keys whose names are associated with names in the palette. The entity index will be taken from the palette of the given key. The type of each key is **_Object_**. Mandatory component of the file. | … |
 | _Object_ | `structureformless` | A container for keys whose names are associated with names in the palette. The entity index will be taken from the palette of the given key. Since specifying a validator is optional (they are all [ValidatorFormless](#validatorformless)), each key is of type **_UIntArray_**, which consists of indexes of entities from the palette. Can be omitted. | EMPTY |
 
-# Keys & Propertys
+# Keys & Properties
+The key is the specific name of the entity type, with which all the **Properties** and **Detector** are synchronized. Next, you can see an enumeration of all possible supported entity names along with a table of their **Properties**.
+
+### `block`
+| Type | Property Name | Description | Example Json |
+| ---  |    :---:      |     ---     |     ---      |
+| _String_ | `reg_name` | Block registration name in ResourceLocation format | "reg_name": "minecraft:diamond_block" |
+| _NumberOperation_| `light` | The lightLevel value of the block | "light": 1 |
+| _BlockPropertys_ | `properties` |  | "properties": { }
+
+### `item`
+| Type | Property Name | Description | Example Json |
+| ---  |    :---:      |     ---     |     ---      |
+| _String_ | `reg_name` | Item registration name in ResourceLocation format | "reg_name": "minecraft:diamond_sword" |
+| _NumberOperation_ | `amount` | Number of items in a stack | "amount": 2 |
+| _Bool_ | `enchanted` | Is the item enchanted? | "enchanted": true |
+
+### `biome`
+
+### `player`
 
 # Validator
 A validator is an algorithm by which the correspondence of entities from the palette in the world is checked.
 ### ValidatorCoord
 
 ### ValidatorFormless
+
+# Special data types
