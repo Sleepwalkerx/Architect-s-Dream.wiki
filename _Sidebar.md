@@ -2,8 +2,8 @@
 * **[Home](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki)**
 # Basic mod features
 * **[How to use Blueprint](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint)**
-* **[How to use Blueprint Viewer (GUI)](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/BlueprintViewer)**
+* **[How to use Blueprint Viewer (GUI)](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint-Viewer)**
 # Modpack creators
-* **[How to use Blueprint Creator](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/BlueprintCreator)**
+* **[How to use Blueprint Creator](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint-Creator)**
 
 
