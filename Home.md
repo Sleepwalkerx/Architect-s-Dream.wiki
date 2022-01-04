@@ -5,7 +5,7 @@ Let's find out what are you looking for here?
 # How to use this mod?
 If you want to learn how to use the basic features of the mod, or just want to start somewhere, these articles are for you:
 * **[How to use Blueprint](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint)**
-* **[How to use Blueprint Viewer (GUI)](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/BlueprintViewer)**
+* **[How to use Blueprint Viewer (GUI)](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint-Viewer)**
 
 # Modpack creators
-* **[How to use Blueprint Creator](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/BlueprintCreator)**
+* **[How to use Blueprint Creator](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint-Creator)**
