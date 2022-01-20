@@ -16,9 +16,23 @@ When you have selected the base 2 points (this is mandatory) you will have 2 cub
 To change the position of the grid, you need to navigate by these squares. <br>
 If you click on the block again with the left mouse button, then the edge of the cube closest to you will move to this position (I will remind you there are only 2 of them). That is, visually you can understand which edge will move to you. If you hold Alt and press the button above, the reverse operation will be performed - the farthest edge will move.
 
+The option in the config file - 'translucentMesh' enables displaying the grid through all objects.
+
 ![Mesh](https://github.com/Sleepwalkerx/Architect-s-Dream/blob/main/images/img4.jpg)
 
 # Blueptins Files
 
 All your files created with the help of the 'Blueprint Creator' are located in the root folder of your game in the directory - 'blueprints'. <br>
 For example: 
+> C:\Users\Sleepwalker\AppData\Roaming\.minecraft\blueprints\
+
+In order for the drawings that you have created to take effect, you need to create a separate data folder for them called 'blueprints'.<br>
+For example:
+> ~\resources\data\architectsdream\blueprints\
+
+If you don't know how to work with a datafile and don't know how it works, I advise you to read the official documentation about it.
+
+# Configuring the Config
+
+The client's config file contains a lot of interesting things that will help you simplify the creation of your drawing. You should study it, although all this will be told in the course of the documentation.
+
