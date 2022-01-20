@@ -10,7 +10,7 @@
 * **[GUI Basics and MainSettings](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/GUI-Basics-and-MainSettings)**
 * **[Render Properties](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Component-Render-Properties)**
 ### Palette Types
-
+* **[Block Type](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Block-Type)**
 ### Engines
 
 
