@@ -9,7 +9,7 @@
 ### Base
 * **[GUI Basics and MainSettings](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/GUI-Basics-and-MainSettings)**
 * **[Render Properties](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Component-Render-Properties)**
-### Paletty Types
+### Palette Types
 
 ### Engines
 
