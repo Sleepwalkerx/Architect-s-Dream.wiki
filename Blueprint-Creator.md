@@ -16,4 +16,4 @@ When you have selected the base 2 points (this is mandatory) you will have 2 cub
 To change the position of the grid, you need to navigate by these squares. <br>
 If you click on the block again with the left mouse button, then the edge of the cube closest to you will move to this position (I will remind you there are only 2 of them). That is, visually you can understand which edge will move to you. If you hold Alt and press the button above, the reverse operation will be performed - the farthest edge will move.
 
-![Mesh](https://github.com/Sleepwalkerx/Architect-s-Dream/blob/main/images/img4.png)
+![Mesh](https://github.com/Sleepwalkerx/Architect-s-Dream/blob/main/images/img4.jpg)
