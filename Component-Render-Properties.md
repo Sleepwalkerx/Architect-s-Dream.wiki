@@ -1,4 +1,4 @@
-# WARNING
+# !!! WARNING !!!
 
 In order not to bother with setting up this component, embed the face of the structure facing north (F3 to help).
 
