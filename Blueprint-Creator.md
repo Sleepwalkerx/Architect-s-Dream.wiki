@@ -38,4 +38,4 @@ The client's config file contains a lot of interesting things that will help you
 
 # What's next?
 
-You need to study the basic components to understand how to make your first drawing. Start with -> 
+You need to study the basic components to understand how to make your first drawing. Start with -> [GuiBasic](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/GUI-Basics-and-MainSettings)
