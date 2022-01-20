@@ -5,5 +5,6 @@
 * **[How to use Blueprint Viewer (GUI)](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint-Viewer)**
 # Modpack creators
 * **[How to use Blueprint Creator](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Blueprint-Creator)**
+* **[GUI Basics and MainSettings](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/GUI-Basics-and-MainSettings)**
 
 
