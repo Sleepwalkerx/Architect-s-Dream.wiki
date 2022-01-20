@@ -36,3 +36,6 @@ If you don't know how to work with a datafile and don't know how it works, I adv
 
 The client's config file contains a lot of interesting things that will help you simplify the creation of your drawing. You should study it, although all this will be told in the course of the documentation.
 
+# What's next?
+
+You need to study the basic components to understand how to make your first drawing. Start with -> 
