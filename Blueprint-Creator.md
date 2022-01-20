@@ -1,3 +1,6 @@
+# !!! WARNING !!! 
+**Before building a large structure, read the basic documentation so that there are no problems.**
+
 # The principle of operation
 
 Creating blueprints adheres to logic - no work with files. <br>
@@ -37,5 +40,7 @@ If you don't know how to work with a datafile and don't know how it works, I adv
 The client's config file contains a lot of interesting things that will help you simplify the creation of your drawing. You should study it, although all this will be told in the course of the documentation.
 
 # What's next?
+
+Learn the basic knowledge about 'Render Prop.' to avoid problems (you don't need to read everything, just understand what can go wrong) ->
 
 You need to study the basic components to understand how to make your first drawing. Start with -> [GuiBasic](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/GUI-Basics-and-MainSettings)
