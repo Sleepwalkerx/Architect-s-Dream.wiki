@@ -12,5 +12,5 @@
 ### Palette Types
 * **[Block Type](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Block-Type)**
 ### Engines
-
+* **[Item Maker](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Engine-Item-Maker)**
 
