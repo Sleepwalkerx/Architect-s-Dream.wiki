@@ -41,6 +41,6 @@ The client's config file contains a lot of interesting things that will help you
 
 # What's next?
 
-Learn the basic knowledge about 'Render Prop.' to avoid problems (you don't need to read everything, just understand what can go wrong) ->
+Learn the basic knowledge about 'Render Prop.' to avoid problems (you don't need to read everything, just understand what can go wrong) -> [Render Prop.](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/Component-Render-Properties)
 
 You need to study the basic components to understand how to make your first drawing. Start with -> [GuiBasic](https://github.com/Sleepwalkerx/Architect-s-Dream/wiki/GUI-Basics-and-MainSettings)
