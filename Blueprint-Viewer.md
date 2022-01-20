@@ -46,5 +46,6 @@ Remember - if the structure does not have properties, you do NOT need to arrange
 
 **Tags** - information about tags. For example, the structure may require you to spruce boards. If there is no tag on the block, you need to look for spruce boards and no others. However, if there is a tag on the structure, it means that you can replace the spruce boards with some other type. Usually everything is simple and you can just put any board, but the tag may be different, so at the moment you can only find out the exact type (and understand what it is) on F3 + H, but this is a very extreme case and the authors of the blueprints will not torment you with this (most likely).
 
+### 6 - Result of Creation
 
-
+What reward will you get for the created structure. It can be anything, but usually by the description of the structure (For example: 'Create Items'), you can understand what will happen.
