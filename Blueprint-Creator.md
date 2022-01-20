@@ -17,3 +17,8 @@ To change the position of the grid, you need to navigate by these squares. <br>
 If you click on the block again with the left mouse button, then the edge of the cube closest to you will move to this position (I will remind you there are only 2 of them). That is, visually you can understand which edge will move to you. If you hold Alt and press the button above, the reverse operation will be performed - the farthest edge will move.
 
 ![Mesh](https://github.com/Sleepwalkerx/Architect-s-Dream/blob/main/images/img4.jpg)
+
+# Blueptins Files
+
+All your files created with the help of the 'Blueprint Creator' are located in the root folder of your game in the directory - 'blueprints'. <br>
+For example: 
