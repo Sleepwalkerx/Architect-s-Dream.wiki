@@ -16,8 +16,8 @@ To change the grid, you need to understand how it works.
 
 When you have selected the base 2 points (this is mandatory) you will have 2 cubes in addition to the main grid (they will not necessarily be displayed where you clicked).
 
-To change the position of the grid, you need to navigate by these squares. <br>
-If you click on the block again with the left mouse button, then the edge of the cube closest to you will move to this position (I will remind you there are only 2 of them). That is, visually you can understand which edge will move to you. If you hold Alt and press the button above, the reverse operation will be performed - the farthest edge will move.
+To change the position of the grid, you need to navigate by these cubes. <br>
+If you click on the block again with the left mouse button, the edge of the first cube will move to this point. That is, the points of the structure alternate.
 
 The option in the config file - 'translucentMesh' enables displaying the grid through all objects.
 
